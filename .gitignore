@@ -1,0 +1,14 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Media (original working files, not needed alongside optimized copies in images/)
+Media/
+.claude/launch.json
